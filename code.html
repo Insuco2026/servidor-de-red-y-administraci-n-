@@ -1,0 +1,1278 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode: "class", theme: {extend: {colors: {"error-container": "#871c34", "on-error-container": "#ff97a3", "inverse-on-surface": "#55545c", "surface-tint": "#cebdff", "on-primary-fixed": "#000000", error: "#f97386", "on-primary-container": "#e9deff", "on-primary-fixed-variant": "#2e007c", primary: "#cebdff", "surface-container-high": "#1e1f29", "outline-variant": "#464754", secondary: "#c6c5cf", "tertiary-fixed": "#6bffc1", "surface-container-highest": "#242531", "inverse-surface": "#fbf8ff", "surface-container": "#181922", "tertiary-fixed-dim": "#5af0b4", "surface-container-low": "#12131b", "tertiary-container": "#6bffc1", "secondary-fixed-dim": "#d4d3dd", "surface-variant": "#242531", "surface-bright": "#2a2b38", "on-error": "#490013", "surface-dim": "#0d0e14", surface: "#0d0e14", "on-tertiary-fixed-variant": "#006b4a", "inverse-primary": "#684cb6", "on-tertiary": "#006948", "on-surface-variant": "#aaaab9", "on-primary": "#482995", "surface-container-lowest": "#000000", "on-secondary": "#3f4048", "primary-container": "#5b3ea8", "primary-fixed": "#a589f8", "on-secondary-fixed-variant": "#5a5b63", "on-surface": "#e5e4f5", "secondary-fixed": "#e3e1ec", background: "#0d0e14", tertiary: "#cdffe3", "primary-fixed-dim": "#987cea", "secondary-container": "#3a3b43", "on-secondary-container": "#bfbec8", "on-tertiary-fixed": "#004b33", "on-background": "#e5e4f5", "on-tertiary-container": "#006042", "on-secondary-fixed": "#3e3f47", outline: "#747483", "error-dim": "#c44b5f", "tertiary-dim": "#5af0b4", "secondary-dim": "#b9b8c2", "primary-dim": "#a88cfb"}, borderRadius: {DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px"}, spacing: {"space-lg": "1.5rem", "space-sm": "0.5rem", "space-xl": "2.5rem", "space-md": "1rem", margin: "2rem", "margin-sm": "1rem", "gutter-sm": "1rem", "space-xs": "0.25rem", gutter: "1.5rem"}, fontFamily: {"headline-md": ["Plus Jakarta Sans"], "body-lg": ["Inter"], "code-sm": ["JetBrains Mono"], "label-sm": ["JetBrains Mono"], "headline-xl-mobile": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "label-md": ["JetBrains Mono"], "body-sm": ["Inter"], "headline-xl": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "code-lg": ["JetBrains Mono"], "headline-lg-mobile": ["Plus Jakarta Sans"], "body-md": ["Inter"], "code-md": ["JetBrains Mono"], headline: ["Geist"], display: ["Geist"], body: ["Geist"], label: ["Geist"]}, fontSize: {"headline-md": ["1.5rem", {lineHeight: "2rem", letterSpacing: "-0.015em", fontWeight: "600"}], "body-lg": ["1.125rem", {lineHeight: "1.75rem", fontWeight: "400"}], "code-sm": ["0.75rem", {lineHeight: "1.25rem", fontWeight: "400"}], "label-sm": ["0.6875rem", {lineHeight: "0.875rem", letterSpacing: "0.05em", fontWeight: "600"}], "headline-xl-mobile": ["2rem", {lineHeight: "2.5rem", letterSpacing: "-0.02em", fontWeight: "700"}], "headline-lg": ["2.25rem", {lineHeight: "2.75rem", letterSpacing: "-0.02em", fontWeight: "600"}], "label-md": ["0.8125rem", {lineHeight: "1rem", letterSpacing: "0.025em", fontWeight: "500"}], "body-sm": ["0.875rem", {lineHeight: "1.375rem", fontWeight: "400"}], "headline-xl": ["3rem", {lineHeight: "3.5rem", letterSpacing: "-0.025em", fontWeight: "700"}], "headline-sm": ["1.25rem", {lineHeight: "1.75rem", letterSpacing: "-0.01em", fontWeight: "600"}], "code-lg": ["1rem", {lineHeight: "1.625rem", fontWeight: "500"}], "headline-lg-mobile": ["1.625rem", {lineHeight: "2rem", letterSpacing: "-0.015em", fontWeight: "600"}], "body-md": ["1rem", {lineHeight: "1.625rem", fontWeight: "400"}], "code-md": ["0.875rem", {lineHeight: "1.5rem", fontWeight: "400"}]}}}};</script></head><body class="bg-background font-body-md text-body-md text-on-background min-h-screen selection:bg-primary-container selection:text-on-primary-container"><header class="fixed top-0 left-0 right-0 z-50 bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.4)]"><div class="h-20 w-full px-gutter flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md shrink-0"><img alt="NetShare Lab Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrDNJyfNjstKzIAoEJ2Z09HCoTpw3Q5TrfpDi5CC-2KYk9BqNBQxjLAAHuE2ysILvKTUH9vDTXk07RhvI0JSBJtJaF4zc_oxwU_Tq709cE0IWGKuB2rE9KSIChcUPAagE7Qyt3o6KlF9S6YEbb67bo6XgnW7wALSualduFtHPnNeeKBzOVYLMj2-e5TRuMGCmkACyOL3ei_Q7jgIzGhQ1PNPkGyU_vW_mXeacJU9y2MJ"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight leading-none">NetShare Lab</span><span class="font-code-sm text-code-sm text-on-surface-variant truncate max-w-[200px] sm:max-w-none">Servicios de Red &amp; Recursos Compartidos</span></div><span class="hidden lg:inline-flex items-center px-space-sm py-space-xs rounded-full bg-surface-container-high text-primary font-label-sm text-label-sm tracking-wide">Módulo SO • Grupo 11</span></div><nav class="hidden 2xl:flex items-center gap-space-xs overflow-x-auto py-space-xs" data-active-classes="bg-primary-container text-on-primary-container font-label-md text-label-md rounded-lg"><a aria-current="page" class="px-space-sm py-space-xs transition-colors whitespace-nowrap bg-primary-container text-on-primary-container font-label-md text-label-md rounded-lg" data-path="inicio" href="#inicio">#inicio</a><a class="px-space-sm py-space-xs rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors whitespace-nowrap" data-path="introduccion" href="#introduccion">#introduccion</a><a class="px-space-sm py-space-xs rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors whitespace-nowrap" data-path="objetivos" href="#objetivos">#objetivos</a><a class="px-space-sm py-space-xs rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors whitespace-nowrap" data-path="fundamentos" href="#fundamentos">#fundamentos</a><a class="px-space-sm py-space-xs rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors whitespace-nowrap" data-path="herramientas" href="#herramientas">#herramientas</a><a class="px-space-sm py-space-xs rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors whitespace-nowrap" data-path="tutorial" href="#tutorial">#tutorial</a><a class="px-space-sm py-space-xs rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors whitespace-nowrap" data-path="laboratorio" href="#laboratorio">#laboratorio</a><a class="px-space-sm py-space-xs rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors whitespace-nowrap" data-path="evidencias" href="#evidencias">#evidencias</a><a class="px-space-sm py-space-xs rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors whitespace-nowrap" data-path="diagnostico" href="#diagnostico">#diagnostico</a><a class="px-space-sm py-space-xs rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors whitespace-nowrap" data-path="evaluacion" href="#evaluacion">#evaluacion</a><a class="px-space-sm py-space-xs rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors whitespace-nowrap" data-path="bibliografia" href="#bibliografia">#bibliografia</a></nav><div class="flex items-center gap-space-sm shrink-0"><div class="hidden sm:flex items-center gap-space-xs px-space-sm py-space-xs rounded-full bg-surface-container-low"><span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span><span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Online / Lab Mode</span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><button aria-label="Abrir menú de secciones" class="2xl:hidden p-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-2xl">menu</span></button></div></div></header><main class="w-full pt-20 bg-background"><div class="flex flex-col w-full text-on-surface">
+<!-- ========================================== -->
+<!-- SECCIÓN 1: PÁGINA DE INICIO (HERO)        -->
+<!-- ========================================== -->
+<section class="relative w-full px-gutter py-space-xl overflow-hidden bg-gradient-to-b from-surface-container-lowest via-surface to-surface-container-low" id="inicio">
+<!-- Glow Orb Decorativo Containment -->
+<div class="absolute -top-32 left-1/2 -translate-x-1/2 w-[700px] h-[350px] bg-primary/10 rounded-full blur-[120px] pointer-events-none"></div>
+<div class="max-w-7xl mx-auto flex flex-col gap-space-lg relative z-10">
+<!-- Overline Technical Pill -->
+<div class="flex flex-wrap items-center gap-space-sm">
+<span class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-surface-container-high text-primary font-label-sm text-label-sm tracking-widest uppercase">
+<span class="material-symbols-outlined text-sm">terminal</span>
+          MANUAL TÉCNICO &amp; LABORATORIO EDUCATIVO • ESPECIALIDAD PROGRAMACIÓN
+        </span>
+<div class="flex items-center gap-space-xs px-space-sm py-space-xs rounded-full bg-surface-container">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary animate-ping"></span>
+<span class="font-code-sm text-code-sm text-secondary">LAN Stack: OK (SMB/CIFS Port 445 Activo)</span>
+</div>
+</div>
+<!-- Main Headline & Subtitle -->
+<div class="max-w-4xl">
+<h1 class="font-headline-xl text-headline-xl sm:text-headline-xl text-on-surface tracking-tight leading-tight">
+          Servicios de Red &amp; Administración de Recursos Compartidos
+        </h1>
+<p class="font-headline-md text-headline-md text-primary mt-space-xs">
+          Módulo de Sistemas Operativos — Grupo 11
+        </p>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-space-md leading-relaxed">
+          Guía pedagógica integral y entorno de simulación diseñado para estudiantes de <span class="text-on-surface font-semibold">Educación Media Técnico-Profesional (EMTP)</span>. Domina la arquitectura cliente-servidor, topologías de compartición de archivos, interoperabilidad multiplataforma Windows-Linux y control granular de listas de acceso (ACLs).
+        </p>
+</div>
+<!-- Quick Action Buttons -->
+<div class="flex flex-wrap items-center gap-space-md">
+<a class="px-space-lg py-space-sm rounded-lg bg-primary-container text-on-primary-container font-headline-sm text-headline-sm hover:bg-primary transition-all duration-200 flex items-center gap-space-xs shadow-md" href="#introduccion">
+<span class="material-symbols-outlined">menu_book</span>
+          Explorar Manual Completo
+        </a>
+<a class="px-space-lg py-space-sm rounded-lg bg-surface-container-high text-on-surface font-headline-sm text-headline-sm hover:bg-surface-container-highest transition-all duration-200 flex items-center gap-space-xs shadow-sm" href="#laboratorio">
+<span class="material-symbols-outlined">science</span>
+          Ir al Laboratorio Práctico
+        </a>
+<a class="px-space-lg py-space-sm rounded-lg bg-surface-container text-secondary font-headline-sm text-headline-sm hover:bg-surface-container-high transition-all duration-200 flex items-center gap-space-xs shadow-sm" href="#evaluacion">
+<span class="material-symbols-outlined">quiz</span>
+          Test de Validación
+        </a>
+</div>
+<!-- Team Presentation Card (Editable Slot for Students) -->
+<div class="mt-space-md p-space-lg rounded-xl bg-surface-container-low backdrop-blur-md shadow-xl flex flex-col lg:flex-row lg:items-center justify-between gap-space-lg">
+<div class="flex items-start gap-space-md">
+<div class="p-space-sm rounded-lg bg-primary/10 text-primary shrink-0">
+<span class="material-symbols-outlined text-4xl">group</span>
+</div>
+<div>
+<div class="flex items-center gap-space-xs">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Ficha de Proyecto Escolar</span>
+<span class="text-on-surface-variant">•</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Año Académico 2024</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface mt-space-xs">Equipo de Desarrollo e Infraestructura • Grupo 11</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Especialidad de Programación / Conectividad y Redes — Nivel 4° Medio Técnico</p>
+</div>
+</div>
+<!-- Student Slots Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-sm">
+<div class="p-space-sm rounded-lg bg-surface-container flex flex-col">
+<span class="font-code-sm text-code-sm text-primary font-semibold">[Alumno 1]</span>
+<span class="font-body-sm text-body-sm text-on-surface font-medium">Administrador Server</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Configuración Samba / AD</span>
+</div>
+<div class="p-space-sm rounded-lg bg-surface-container flex flex-col">
+<span class="font-code-sm text-code-sm text-primary font-semibold">[Alumno 2]</span>
+<span class="font-body-sm text-body-sm text-on-surface font-medium">Especialista en Redes</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Topología &amp; Firewall</span>
+</div>
+<div class="p-space-sm rounded-lg bg-surface-container flex flex-col">
+<span class="font-code-sm text-code-sm text-secondary font-semibold">[Alumno 3]</span>
+<span class="font-body-sm text-body-sm text-on-surface font-medium">Seguridad &amp; Permisos</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Auditoría NTFS / ACL</span>
+</div>
+<div class="p-space-sm rounded-lg bg-surface-container flex flex-col">
+<span class="font-code-sm text-code-sm text-secondary font-semibold">[Alumno 4]</span>
+<span class="font-body-sm text-body-sm text-on-surface font-medium">Documentación &amp; QA</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Manuales &amp; Pruebas CLI</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ========================================== -->
+<!-- SECCIÓN 2: INTRODUCCIÓN                   -->
+<!-- ========================================== -->
+<section class="w-full px-gutter py-space-xl bg-surface" id="introduccion">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<div>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest">Capítulo 01 // Marco Conceptual</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight mt-space-xs">
+          ¿Qué son los Servicios de Red y Recursos Compartidos?
+        </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-4xl mt-space-sm">
+          En el ecosistema TI contemporáneo, los recursos compartidos constituyen el pilar fundamental que permite a estaciones heterogéneas intercambiar conjuntos de datos, servicios de impresión centralizados, sockets de comunicación e imágenes de despliegue sin transferencias físicas manuales.
+        </p>
+</div>
+<!-- Concept Breakdown Cards -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<div class="p-space-lg rounded-xl bg-surface-container flex flex-col gap-space-sm shadow-md">
+<div class="w-12 h-12 rounded-lg bg-primary/10 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-2xl">folder_shared</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Carpetas y Volúmenes</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Directorios estructurados alojados en un servidor dedicado y proyectados hacia la red local (LAN) bajo esquemas de sincronización multiusuario concurrentes.
+          </p>
+<span class="font-code-sm text-code-sm text-primary mt-auto">Rutas UNC: \\server\compartida</span>
+</div>
+<div class="p-space-lg rounded-xl bg-surface-container flex flex-col gap-space-sm shadow-md">
+<div class="w-12 h-12 rounded-lg bg-secondary/10 text-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-2xl">print</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Colas de Impresión de Red</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Administración centralizada de trabajos de impresión (SPOOL) compartidos mediante protocolos IPP/RAW, evitando duplicidad de hardware en dependencias técnicas.
+          </p>
+<span class="font-code-sm text-code-sm text-secondary mt-auto">Spooler Service: Port 9100/631</span>
+</div>
+<div class="p-space-lg rounded-xl bg-surface-container flex flex-col gap-space-sm shadow-md">
+<div class="w-12 h-12 rounded-lg bg-tertiary-container/20 text-tertiary flex items-center justify-center">
+<span class="material-symbols-outlined text-2xl">security</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Seguridad y Autenticación</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Validación estricta de credenciales a través de catálogos locales SAM o directorios centralizados (LDAP / Active Directory) antes de conceder cualquier descriptor de archivo.
+          </p>
+<span class="font-code-sm text-code-sm text-tertiary mt-auto">Kerberos / NTLMv2 Validation</span>
+</div>
+</div>
+<!-- High Precision Interactive Visual Diagram (SVG) -->
+<div class="p-space-lg rounded-xl bg-surface-container-low shadow-xl">
+<div class="flex items-center justify-between mb-space-md">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Topología Lógica de Comunicación SMB &amp; Recursos Compartidos</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Diagrama de flujo de paquetes, handshake TCP/IP y resolución de identidades en red local.</p>
+</div>
+<span class="px-space-sm py-space-xs rounded bg-surface-container-high text-primary font-label-sm text-label-sm">
+            Subnet: 192.168.10.0/24
+          </span>
+</div>
+<!-- SVG Topology Diagram -->
+<div class="w-full overflow-x-auto py-space-sm">
+<svg class="w-full min-w-[700px] h-auto max-h-[380px] select-none font-code-sm" viewbox="0 0 960 360" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<lineargradient id="serverGrad" x1="0%" x2="100%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#06b6d4" stop-opacity="0.25"></stop>
+<stop offset="100%" stop-color="#171f33" stop-opacity="0.9"></stop>
+</lineargradient>
+<lineargradient id="clientGrad" x1="0%" x2="100%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#4edea3" stop-opacity="0.2"></stop>
+<stop offset="100%" stop-color="#171f33" stop-opacity="0.9"></stop>
+</lineargradient>
+<filter height="140%" id="glowEffect" width="140%" x="-20%" y="-20%">
+<fegaussianblur result="blur" stddeviation="3"></fegaussianblur>
+<fecomposite in="SourceGraphic" in2="blur" operator="over"></fecomposite>
+</filter>
+</defs>
+<!-- Background Grid Lines -->
+<pattern height="40" id="grid" patternunits="userSpaceOnUse" width="40">
+<path d="M 40 0 L 0 0 0 40" fill="none" stroke="#222a3d" stroke-width="0.5"></path>
+</pattern>
+<rect fill="url(#grid)" height="360" opacity="0.5" rx="8" width="960"></rect>
+<!-- BUS DE COMUNICACIÓN CENTRAL -->
+<line stroke="#3d494c" stroke-dasharray="6 6" stroke-width="4" x1="160" x2="800" y1="180" y2="180"></line>
+<rect fill="#171f33" height="28" rx="6" stroke="#06b6d4" stroke-width="1.5" width="120" x="420" y="166"></rect>
+<text fill="#4cd7f6" font-size="11" font-weight="600" text-anchor="middle" x="480" y="184">SWITCH CORE L2</text>
+<!-- SERVIDOR CENTRAL -->
+<g transform="translate(60, 100)">
+<rect fill="url(#serverGrad)" height="160" rx="12" stroke="#4cd7f6" stroke-width="2" width="180"></rect>
+<!-- Icon/Header -->
+<rect fill="#0b1326" height="26" rx="4" width="140" x="20" y="20"></rect>
+<circle cx="34" cy="33" fill="#4edea3" r="4"></circle>
+<circle cx="48" cy="33" fill="#4cd7f6" r="4"></circle>
+<text fill="#dae2fd" font-size="11" font-weight="600" x="64" y="37">SRV-FILESHARE</text>
+<!-- Server Status Details -->
+<text fill="#4cd7f6" font-size="10" x="20" y="70">IP: 192.168.10.10</text>
+<text fill="#dae2fd" font-size="10" x="20" y="88">Role: Samba / AD DS</text>
+<text fill="#4edea3" font-size="10" x="20" y="106">TCP Ports: 445, 139</text>
+<text fill="#bcc9cd" font-size="9" x="20" y="124">Share: /srv/recursos</text>
+<!-- Connection line to switch -->
+<path d="M 180 80 L 420 80" stroke="#4cd7f6" stroke-dasharray="4 4" stroke-width="2"></path>
+</g>
+<!-- CLIENTE 1: WINDOWS 11 -->
+<g transform="translate(680, 40)">
+<rect fill="url(#clientGrad)" height="85" rx="10" stroke="#4edea3" stroke-width="1.5" width="180"></rect>
+<text fill="#dae2fd" font-size="11" font-weight="600" x="20" y="24">CLI-WIN11-01</text>
+<text fill="#bcc9cd" font-size="10" x="20" y="42">IP: 192.168.10.101</text>
+<text fill="#4edea3" font-size="10" x="20" y="60">Mapeo: Z:\ (SMB 3.1.1)</text>
+<!-- Link -->
+<path d="M 0 42 L -140 42 L -140 140" stroke="#4edea3" stroke-dasharray="3 3" stroke-width="1.5"></path>
+</g>
+<!-- CLIENTE 2: UBUNTU LINUX WORKSTATION -->
+<g transform="translate(680, 140)">
+<rect fill="url(#clientGrad)" height="85" rx="10" stroke="#4edea3" stroke-width="1.5" width="180"></rect>
+<text fill="#dae2fd" font-size="11" font-weight="600" x="20" y="24">CLI-UBUNTU-02</text>
+<text fill="#bcc9cd" font-size="10" x="20" y="42">IP: 192.168.10.102</text>
+<text fill="#7bd0ff" font-size="10" x="20" y="60">Mount: cifs-utils /mnt/share</text>
+<!-- Link -->
+<path d="M 0 42 L -140 42" stroke="#4edea3" stroke-dasharray="3 3" stroke-width="1.5"></path>
+</g>
+<!-- CLIENTE 3: IMPRESORA RED / IPP -->
+<g transform="translate(680, 240)">
+<rect fill="url(#clientGrad)" height="85" rx="10" stroke="#7bd0ff" stroke-width="1.5" width="180"></rect>
+<text fill="#dae2fd" font-size="11" font-weight="600" x="20" y="24">PRN-CORP-LASER</text>
+<text fill="#bcc9cd" font-size="10" x="20" y="42">IP: 192.168.10.200</text>
+<text fill="#7bd0ff" font-size="10" x="20" y="60">Spooler: RAW 9100 / IPP</text>
+<!-- Link -->
+<path d="M 0 42 L -140 42 L -140 -50" stroke="#7bd0ff" stroke-dasharray="3 3" stroke-width="1.5"></path>
+</g>
+<!-- Packet transmission animated look -->
+<circle cx="340" cy="180" fill="#4cd7f6" filter="url(#glowEffect)" r="5">
+<animate attributename="cx" dur="2.5s" from="240" repeatcount="indefinite" to="540"></animate>
+</circle>
+<circle cx="580" cy="82" fill="#4edea3" r="4">
+<animate attributename="cx" dur="2s" from="540" repeatcount="indefinite" to="680"></animate>
+</circle>
+<!-- Floating Packet Description -->
+<rect fill="#0b1326" height="24" rx="4" stroke="#4cd7f6" stroke-width="0.8" width="130" x="280" y="130"></rect>
+<text fill="#4cd7f6" font-size="9" text-anchor="middle" x="345" y="146">SMB2_CREATE / NTLM</text>
+</svg>
+</div>
+</div>
+</div>
+</section>
+<!-- ========================================== -->
+<!-- SECCIÓN 3: OBJETIVOS                      -->
+<!-- ========================================== -->
+<section class="w-full px-gutter py-space-xl bg-surface-container-low" id="objetivos">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<div>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest">Capítulo 02 // Perfil de Egreso &amp; Habilidades</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight mt-space-xs">
+          Objetivos de Aprendizaje Técnico
+        </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl mt-space-sm">
+          Competencias técnicas que el alumno adquirirá y validará al completar las unidades teóricas y laboratorios de este portal:
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- Objective 1 -->
+<div class="p-space-lg rounded-xl bg-surface-container flex flex-col justify-between shadow-md">
+<div class="flex flex-col gap-space-sm">
+<div class="w-12 h-12 rounded-lg bg-primary/10 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-2xl">dns</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary font-semibold">OBJETIVO 01</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Levantamiento de Servicios</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Instalar, inicializar y supervisar daemons de compartición de red tanto en entornos Windows Server como servidores Linux mediante utilidades de control `systemd`.
+            </p>
+</div>
+<div class="pt-space-md">
+<span class="font-code-sm text-code-sm text-on-surface-variant block">Competencia: Sysadmin Base</span>
+</div>
+</div>
+<!-- Objective 2 -->
+<div class="p-space-lg rounded-xl bg-surface-container flex flex-col justify-between shadow-md">
+<div class="flex flex-col gap-space-sm">
+<div class="w-12 h-12 rounded-lg bg-secondary/10 text-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-2xl">share</span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary font-semibold">OBJETIVO 02</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Protocolos SMB y NFS</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Diseñar y desplegar recursos compartidos multiplataforma resolviendo conflictos de protocolo SMB (CIFS) para clientes Windows y NFS para clientes de ecosistema Unix.
+            </p>
+</div>
+<div class="pt-space-md">
+<span class="font-code-sm text-code-sm text-on-surface-variant block">Competencia: Interoperabilidad</span>
+</div>
+</div>
+<!-- Objective 3 -->
+<div class="p-space-lg rounded-xl bg-surface-container flex flex-col justify-between shadow-md">
+<div class="flex flex-col gap-space-sm">
+<div class="w-12 h-12 rounded-lg bg-tertiary-container/20 text-tertiary flex items-center justify-center">
+<span class="material-symbols-outlined text-2xl">admin_panel_settings</span>
+</div>
+<span class="font-label-sm text-label-sm text-tertiary font-semibold">OBJETIVO 03</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Gestión de Permisos</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Discernir con exactitud milimétrica la interacción entre permisos a nivel de recurso compartido y permisos del sistema de archivos local (NTFS vs POSIX/chmod).
+            </p>
+</div>
+<div class="pt-space-md">
+<span class="font-code-sm text-code-sm text-on-surface-variant block">Competencia: Seguridad Lógica</span>
+</div>
+</div>
+<!-- Objective 4 -->
+<div class="p-space-lg rounded-xl bg-surface-container flex flex-col justify-between shadow-md">
+<div class="flex flex-col gap-space-sm">
+<div class="w-12 h-12 rounded-lg bg-error-container/40 text-error flex items-center justify-center">
+<span class="material-symbols-outlined text-2xl">verified_user</span>
+</div>
+<span class="font-label-sm text-label-sm text-error font-semibold">OBJETIVO 04</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Auditoría &amp; Firewalls</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Asegurar el perímetro mediante reglas de cortafuegos en puertos específicos (445/139/53) y activar auditoría de eventos de lectura/escritura en logs del sistema.
+            </p>
+</div>
+<div class="pt-space-md">
+<span class="font-code-sm text-code-sm text-on-surface-variant block">Competencia: Ciberseguridad TI</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ========================================== -->
+<!-- SECCIÓN 4: FUNDAMENTOS TÉCNICOS           -->
+<!-- ========================================== -->
+<section class="w-full px-gutter py-space-xl bg-surface" id="fundamentos">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<div>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest">Capítulo 03 // Arquitectura &amp; Protocolos</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight mt-space-xs">
+          Fundamentos Técnicos Esenciales
+        </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl mt-space-sm">
+          Comprender los cimientos conceptuales que gobiernan el intercambio de tramas y la negociación de permisos entre nodos de red.
+        </p>
+</div>
+<!-- Bento Grid de Fundamentos -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-md">
+<!-- Card 1: Cliente/Servidor -->
+<div class="p-space-lg rounded-xl bg-surface-container flex flex-col gap-space-sm shadow-md">
+<div class="flex items-center justify-between">
+<span class="material-symbols-outlined text-primary text-3xl">lan</span>
+<span class="font-code-sm text-code-sm px-space-xs py-space-xs rounded bg-surface-container-high text-primary">TCP Stack</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Arquitectura Cliente-Servidor</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Un host proveedor (servidor) mantiene sockets abiertos a la escucha en puertos específicos. El cliente solicita el descriptor de archivo iniciando un protocolo de enlace en tres vías (<span class="font-code-sm text-primary">SYN, SYN-ACK, ACK</span>).
+          </p>
+<div class="mt-space-sm p-space-sm rounded bg-surface-container-lowest font-code-sm text-code-sm text-on-surface-variant space-y-1">
+<div><span class="text-primary font-bold">Port 445:</span> SMB Directo sobre TCP</div>
+<div><span class="text-primary font-bold">Port 139:</span> NetBIOS Session Service</div>
+<div><span class="text-secondary font-bold">Port 53:</span> DNS Host Name Resolution</div>
+<div><span class="text-secondary font-bold">Port 67/68:</span> DHCP Client/Server DORA</div>
+</div>
+</div>
+<!-- Card 2: SMB vs NFS -->
+<div class="p-space-lg rounded-xl bg-surface-container flex flex-col gap-space-sm shadow-md">
+<div class="flex items-center justify-between">
+<span class="material-symbols-outlined text-secondary text-3xl">swap_horiz</span>
+<span class="font-code-sm text-code-sm px-space-xs py-space-xs rounded bg-surface-container-high text-secondary">Dialectos</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">SMB/CIFS versus NFS</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Dos filosofías de red distintas: SMB destaca por su riqueza en bloqueo de archivos concurrentes y metadatos de seguridad Windows; NFS se enfoca en rendimiento directo sobre sistemas Unix.
+          </p>
+<div class="mt-space-sm p-space-sm rounded bg-surface-container-lowest font-code-sm text-code-sm text-on-surface-variant space-y-1">
+<div><span class="text-on-surface font-semibold">SMB 3.1.1:</span> Cifrado AES-128-GCM nativo.</div>
+<div><span class="text-on-surface font-semibold">Samba 4:</span> Compatibilidad total con AD.</div>
+<div><span class="text-on-surface font-semibold">NFS v4:</span> Stateful, mapeo RPC unificado.</div>
+</div>
+</div>
+<!-- Card 3: Servicios de Soporte -->
+<div class="p-space-lg rounded-xl bg-surface-container flex flex-col gap-space-sm shadow-md">
+<div class="flex items-center justify-between">
+<span class="material-symbols-outlined text-tertiary text-3xl">hub</span>
+<span class="font-code-sm text-code-sm px-space-xs py-space-xs rounded bg-surface-container-high text-tertiary">Core Services</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Servicios Críticos: DNS y DHCP</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Ningún recurso compartido opera con fiabilidad sin servicios de apoyo: <span class="text-tertiary font-medium">DHCP</span> proporciona direccionamiento coordinado sin duplicidades; <span class="text-tertiary font-medium">DNS</span> traduce nombres humanos a direcciones IPv4.
+          </p>
+<div class="mt-space-sm p-space-sm rounded bg-surface-container-lowest font-code-sm text-code-sm text-on-surface-variant space-y-1">
+<div><span class="text-tertiary">D.O.R.A.:</span> Discover, Offer, Request, Ack.</div>
+<div><span class="text-tertiary">A Record:</span> SRV-FILE01 -&gt; 192.168.10.10</div>
+</div>
+</div>
+</div>
+<!-- DIAGRAMA: COMPARACIÓN DE PERMISOS EFECTIVOS (SHARE vs NTFS/POSIX) -->
+<div class="p-space-lg rounded-xl bg-surface-container-low shadow-xl flex flex-col gap-space-md">
+<div>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider">Regla Cardinal de Seguridad TI</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mt-space-xs">
+            Cálculo del Permiso Efectivo: Permisos de Red (Share) vs. Permisos Locales (NTFS / POSIX)
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Cuando un usuario accede a una carpeta compartida a través de la red, los dos niveles de permisos se evalúan de forma simultánea. El resultado final siempre será el <span class="text-error font-semibold underline">MÁS RESTRICTIVO</span> de ambos.
+          </p>
+</div>
+<!-- Interactive Visual Resolution Flow -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-space-md items-center">
+<!-- Box A: Share Permissions -->
+<div class="p-space-md rounded-lg bg-surface-container flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm text-primary">Nivel 1: Red (Share)</span>
+<span class="material-symbols-outlined text-primary">cloud_queue</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Filtro perimetral del servicio Samba o SMB de Windows.</p>
+<div class="p-space-sm rounded bg-surface-container-lowest font-code-sm text-code-sm">
+<div class="text-on-surface font-medium">Configurado en:</div>
+<div class="text-primary">Permisos de Compartir / smb.conf</div>
+<div class="mt-1 text-secondary">Ejemplo: Lectura (Read Only)</div>
+</div>
+</div>
+<!-- Divider / Operation Symbol -->
+<div class="flex flex-col items-center justify-center p-space-sm text-center">
+<span class="font-code-lg text-code-lg text-primary font-bold">INTERSECCIÓN (AND)</span>
+<span class="material-symbols-outlined text-4xl text-on-surface-variant my-1">cloud_upload</span>
+<span class="font-label-sm text-label-sm text-error uppercase font-bold">Filtro Más Restrictivo</span>
+</div>
+<!-- Box B: NTFS / File System Permissions -->
+<div class="p-space-md rounded-lg bg-surface-container flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm text-secondary">Nivel 2: Local (NTFS / POSIX)</span>
+<span class="material-symbols-outlined text-secondary">markdown_copy</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Descriptor de seguridad directo sobre el disco físico (ACLs).</p>
+<div class="p-space-sm rounded bg-surface-container-lowest font-code-sm text-code-sm">
+<div class="text-on-surface font-medium">Configurado en:</div>
+<div class="text-secondary">Pestaña Seguridad / chmod 770</div>
+<div class="mt-1 text-primary">Ejemplo: Control Total (Full Control)</div>
+</div>
+</div>
+</div>
+<!-- Result Banner -->
+<div class="p-space-md rounded-lg bg-primary-container text-on-primary-container flex items-center justify-between flex-wrap gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-3xl">verified</span>
+<div>
+<div class="font-headline-sm text-headline-sm font-bold">Permiso Efectivo Resultante: SOLO LECTURA</div>
+<div class="font-body-sm text-body-sm opacity-90">Aunque el sistema local le confiera Control Total, la puerta de entrada de red solo autorizó lectura.</div>
+</div>
+</div>
+<span class="font-code-sm text-code-sm px-space-sm py-space-xs rounded bg-on-primary-container text-primary-container font-bold">
+            MIN(Share, NTFS)
+          </span>
+</div>
+</div>
+</div>
+</section>
+<!-- ========================================== -->
+<!-- SECCIÓN 5: HERRAMIENTAS Y COMANDOS        -->
+<!-- ========================================== -->
+<section class="w-full px-gutter py-space-xl bg-surface-container-low" id="herramientas">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<div>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest">Capítulo 04 // Referencia CLI &amp; Comandos</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight mt-space-xs">
+          Herramientas y Comandos Operativos
+        </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl mt-space-sm">
+          Comandos indispensables para la administración, depuración y auditoría de recursos compartidos en Windows Server y GNU/Linux.
+        </p>
+</div>
+<!-- Responsive Technical Table -->
+<div class="overflow-x-auto rounded-xl shadow-xl bg-surface-container">
+<table class="w-full text-left font-body-sm text-body-sm text-on-surface">
+<thead class="bg-surface-container-highest text-primary font-code-sm text-code-sm uppercase tracking-wider">
+<tr>
+<th class="py-space-md px-space-md" scope="col">Herramienta / Comando</th>
+<th class="py-space-md px-space-md" scope="col">S.O.</th>
+<th class="py-space-md px-space-md" scope="col">Sintaxis de Ejemplo</th>
+<th class="py-space-md px-space-md" scope="col">Función Principal</th>
+<th class="py-space-md px-space-md text-right" scope="col">Acción</th>
+</tr>
+</thead>
+<tbody class="font-code-sm text-code-sm">
+<!-- Row 1: net share -->
+<tr class="hover:bg-surface-container-high transition-colors">
+<td class="py-space-sm px-space-md font-bold text-primary">net share</td>
+<td class="py-space-sm px-space-md"><span class="px-space-xs py-space-xs rounded bg-surface-container-lowest text-on-surface">Windows</span></td>
+<td class="py-space-sm px-space-md text-on-surface-variant"><code>net share Documentos=C:\Shares /grant:everyone,READ</code></td>
+<td class="py-space-sm px-space-md font-body-sm text-body-sm text-on-surface">Crea, consulta o elimina carpetas compartidas locales en Windows.</td>
+<td class="py-space-sm px-space-md text-right">
+<button class="px-space-sm py-space-xs rounded bg-surface-container-high text-primary hover:bg-primary hover:text-on-primary transition-colors text-xs" onclick="navigator.clipboard.writeText('net share Documentos=C:\\Shares /grant:everyone,READ'); showToast(this);" type="button">
+                  Copiar
+                </button>
+</td>
+</tr>
+<!-- Row 2: net use -->
+<tr class="hover:bg-surface-container-high transition-colors">
+<td class="py-space-sm px-space-md font-bold text-primary">net use</td>
+<td class="py-space-sm px-space-md"><span class="px-space-xs py-space-xs rounded bg-surface-container-lowest text-on-surface">Windows</span></td>
+<td class="py-space-sm px-space-md text-on-surface-variant"><code>net use Z: \\192.168.10.10\Documentos /persistent:yes</code></td>
+<td class="py-space-sm px-space-md font-body-sm text-body-sm text-on-surface">Mapea y conecta un recurso compartido remoto como una letra de unidad física.</td>
+<td class="py-space-sm px-space-md text-right">
+<button class="px-space-sm py-space-xs rounded bg-surface-container-high text-primary hover:bg-primary hover:text-on-primary transition-colors text-xs" onclick="navigator.clipboard.writeText('net use Z: \\\\192.168.10.10\\Documentos /persistent:yes'); showToast(this);" type="button">
+                  Copiar
+                </button>
+</td>
+</tr>
+<!-- Row 3: testparm -->
+<tr class="hover:bg-surface-container-high transition-colors">
+<td class="py-space-sm px-space-md font-bold text-secondary">testparm</td>
+<td class="py-space-sm px-space-md"><span class="px-space-xs py-space-xs rounded bg-surface-container-lowest text-secondary">Linux</span></td>
+<td class="py-space-sm px-space-md text-on-surface-variant"><code>testparm -s /etc/samba/smb.conf</code></td>
+<td class="py-space-sm px-space-md font-body-sm text-body-sm text-on-surface">Comprueba la sintaxis interna y validación lógica del archivo smb.conf de Samba.</td>
+<td class="py-space-sm px-space-md text-right">
+<button class="px-space-sm py-space-xs rounded bg-surface-container-high text-secondary hover:bg-secondary hover:text-on-secondary transition-colors text-xs" onclick="navigator.clipboard.writeText('testparm -s /etc/samba/smb.conf'); showToast(this);" type="button">
+                  Copiar
+                </button>
+</td>
+</tr>
+<!-- Row 4: smbclient -->
+<tr class="hover:bg-surface-container-high transition-colors">
+<td class="py-space-sm px-space-md font-bold text-secondary">smbclient</td>
+<td class="py-space-sm px-space-md"><span class="px-space-xs py-space-xs rounded bg-surface-container-lowest text-secondary">Linux</span></td>
+<td class="py-space-sm px-space-md text-on-surface-variant"><code>smbclient -L //192.168.10.10 -U alumno</code></td>
+<td class="py-space-sm px-space-md font-body-sm text-body-sm text-on-surface">Herramienta similar a un cliente FTP para enumerar y descargar archivos vía SMB.</td>
+<td class="py-space-sm px-space-md text-right">
+<button class="px-space-sm py-space-xs rounded bg-surface-container-high text-secondary hover:bg-secondary hover:text-on-secondary transition-colors text-xs" onclick="navigator.clipboard.writeText('smbclient -L //192.168.10.10 -U alumno'); showToast(this);" type="button">
+                  Copiar
+                </button>
+</td>
+</tr>
+<!-- Row 5: chmod / chown -->
+<tr class="hover:bg-surface-container-high transition-colors">
+<td class="py-space-sm px-space-md font-bold text-secondary">chmod / chown</td>
+<td class="py-space-sm px-space-md"><span class="px-space-xs py-space-xs rounded bg-surface-container-lowest text-secondary">Linux</span></td>
+<td class="py-space-sm px-space-md text-on-surface-variant"><code>sudo chown -R nobody:nogroup /srv/publico &amp;&amp; sudo chmod 775 /srv/publico</code></td>
+<td class="py-space-sm px-space-md font-body-sm text-body-sm text-on-surface">Establece ownership y máscara octal POSIX sobre el filesystem raíz.</td>
+<td class="py-space-sm px-space-md text-right">
+<button class="px-space-sm py-space-xs rounded bg-surface-container-high text-secondary hover:bg-secondary hover:text-on-secondary transition-colors text-xs" onclick="navigator.clipboard.writeText('sudo chown -R nobody:nogroup /srv/publico &amp;&amp; sudo chmod 775 /srv/publico'); showToast(this);" type="button">
+                  Copiar
+                </button>
+</td>
+</tr>
+<!-- Row 6: systemctl smbd -->
+<tr class="hover:bg-surface-container-high transition-colors">
+<td class="py-space-sm px-space-md font-bold text-secondary">systemctl</td>
+<td class="py-space-sm px-space-md"><span class="px-space-xs py-space-xs rounded bg-surface-container-lowest text-secondary">Linux</span></td>
+<td class="py-space-sm px-space-md text-on-surface-variant"><code>sudo systemctl restart smbd nmbd</code></td>
+<td class="py-space-sm px-space-md font-body-sm text-body-sm text-on-surface">Reinicia y aplica cambios dinámicos a los daemons de red Samba.</td>
+<td class="py-space-sm px-space-md text-right">
+<button class="px-space-sm py-space-xs rounded bg-surface-container-high text-secondary hover:bg-secondary hover:text-on-secondary transition-colors text-xs" onclick="navigator.clipboard.writeText('sudo systemctl restart smbd nmbd'); showToast(this);" type="button">
+                  Copiar
+                </button>
+</td>
+</tr>
+<!-- Row 7: Get-SmbShare PowerShell -->
+<tr class="hover:bg-surface-container-high transition-colors">
+<td class="py-space-sm px-space-md font-bold text-tertiary">Get-SmbShare</td>
+<td class="py-space-sm px-space-md"><span class="px-space-xs py-space-xs rounded bg-surface-container-lowest text-tertiary">PowerShell</span></td>
+<td class="py-space-sm px-space-md text-on-surface-variant"><code>Get-SmbShare | Format-Table -AutoSize</code></td>
+<td class="py-space-sm px-space-md font-body-sm text-body-sm text-on-surface">Cmdlet avanzado para inspeccionar propiedades y permisos de carpetas SMB.</td>
+<td class="py-space-sm px-space-md text-right">
+<button class="px-space-sm py-space-xs rounded bg-surface-container-high text-tertiary hover:bg-tertiary hover:text-on-tertiary transition-colors text-xs" onclick="navigator.clipboard.writeText('Get-SmbShare | Format-Table -AutoSize'); showToast(this);" type="button">
+                  Copiar
+                </button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+<!-- ========================================== -->
+<!-- SECCIÓN 6: TUTORIAL PASO A PASO           -->
+<!-- ========================================== -->
+<section class="w-full px-gutter py-space-xl bg-surface" id="tutorial">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<div>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest">Capítulo 05 // Práctica Guiada</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight mt-space-xs">
+          Tutorial Paso a Paso: Implementación de Recurso Compartido
+        </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl mt-space-sm">
+          Sigue esta secuencia estandarizada de 5 fases para publicar de forma segura un recurso de almacenamiento accesible por red.
+        </p>
+</div>
+<!-- Warning Callout: Principio de Menor Privilegio -->
+<div class="p-space-md rounded-xl bg-error-container/30 text-on-error-container flex items-start gap-space-md shadow-md">
+<span class="material-symbols-outlined text-error text-3xl shrink-0 mt-1">gpp_maybe</span>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-error font-bold">Aviso Crítico de Ciberseguridad: Principio de Menor Privilegio (PoLP)</h4>
+<p class="font-body-sm text-body-sm text-on-error-container mt-1">
+            Jamás asigne permisos de red "Control Total" al grupo genérico <code class="px-1 rounded bg-surface-container-lowest text-error">Todos</code> (Everyone). Esta práctica expone el servidor a modificaciones maliciosas o ataques de ransomware propagados por estaciones comprometidas en la misma VLAN.
+          </p>
+</div>
+</div>
+<!-- Steps 1 to 5 Accordion-Like Sequential Cards -->
+<div class="flex flex-col gap-space-md">
+<!-- Paso 1 -->
+<div class="p-space-lg rounded-xl bg-surface-container flex flex-col md:flex-row gap-space-md shadow-md">
+<div class="w-12 h-12 rounded-full bg-primary/20 text-primary flex items-center justify-center font-headline-sm text-headline-sm font-bold shrink-0">
+            1
+          </div>
+<div class="flex-1 flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-primary uppercase">Fase 1: Preparación del Almacenamiento Local</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Creación del Directorio de Trabajo</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Se recomienda alojar los recursos fuera de la partición primaria de arranque del sistema operativo siempre que sea factible.
+            </p>
+<div class="mt-space-xs p-space-sm rounded-lg bg-surface-container-lowest font-code-sm text-code-sm text-on-surface flex items-center justify-between">
+<span><span class="text-secondary font-bold"># Linux:</span> sudo mkdir -p /srv/shares/proyectos_emtp</span>
+<button class="text-primary hover:text-on-surface text-xs font-semibold" onclick="navigator.clipboard.writeText('sudo mkdir -p /srv/shares/proyectos_emtp'); showToast(this);" type="button">COPIAR</button>
+</div>
+<div class="p-space-sm rounded-lg bg-surface-container-lowest font-code-sm text-code-sm text-on-surface flex items-center justify-between">
+<span><span class="text-primary font-bold">PS Windows:</span> New-Item -ItemType Directory -Path "C:\Shares\Proyectos"</span>
+<button class="text-primary hover:text-on-surface text-xs font-semibold" onclick="navigator.clipboard.writeText('New-Item -ItemType Directory -Path &quot;C:\\Shares\\Proyectos&quot;'); showToast(this);" type="button">COPIAR</button>
+</div>
+</div>
+</div>
+<!-- Paso 2 -->
+<div class="p-space-lg rounded-xl bg-surface-container flex flex-col md:flex-row gap-space-md shadow-md">
+<div class="w-12 h-12 rounded-full bg-primary/20 text-primary flex items-center justify-center font-headline-sm text-headline-sm font-bold shrink-0">
+            2
+          </div>
+<div class="flex-1 flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-primary uppercase">Fase 2: Levantamiento del Servicio de Red</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Habilitación de SMB / Configuración Samba</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              En Linux editamos el archivo <code class="text-primary font-code-sm">/etc/samba/smb.conf</code> agregando la definición del recurso:
+            </p>
+<div class="mt-space-xs p-space-sm rounded-lg bg-surface-container-lowest font-code-sm text-code-sm text-secondary">
+              [ProyectosEMTP]<br/>
+                comment = Repositorio Compartido Grupo 11<br/>
+                path = /srv/shares/proyectos_emtp<br/>
+                read only = no<br/>
+                browsable = yes<br/>
+                valid users = @alumnos, admin
+            </div>
+</div>
+</div>
+<!-- Paso 3 -->
+<div class="p-space-lg rounded-xl bg-surface-container flex flex-col md:flex-row gap-space-md shadow-md">
+<div class="w-12 h-12 rounded-full bg-secondary/20 text-secondary flex items-center justify-center font-headline-sm text-headline-sm font-bold shrink-0">
+            3
+          </div>
+<div class="flex-1 flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-secondary uppercase">Fase 3: Asignación de Permisos de Red</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Definición de Permisos de Recurso Compartido (Share)</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              En Windows Server, utilizar el Administrador del Servidor o PowerShell para especificar acceso a nivel de red con restricción por grupo.
+            </p>
+<div class="mt-space-xs p-space-sm rounded-lg bg-surface-container-lowest font-code-sm text-code-sm text-on-surface flex items-center justify-between">
+<span>Grant-SmbShareAccess -Name "Proyectos" -AccountName "G_Desarrollo" -AccessRight Change -Force</span>
+<button class="text-secondary hover:text-on-surface text-xs font-semibold" onclick="navigator.clipboard.writeText('Grant-SmbShareAccess -Name &quot;Proyectos&quot; -AccountName &quot;G_Desarrollo&quot; -AccessRight Change -Force'); showToast(this);" type="button">COPIAR</button>
+</div>
+</div>
+</div>
+<!-- Paso 4 -->
+<div class="p-space-lg rounded-xl bg-surface-container flex flex-col md:flex-row gap-space-md shadow-md">
+<div class="w-12 h-12 rounded-full bg-secondary/20 text-secondary flex items-center justify-center font-headline-sm text-headline-sm font-bold shrink-0">
+            4
+          </div>
+<div class="flex-1 flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-secondary uppercase">Fase 4: Sincronización de Permisos Locales</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Ajuste de Descriptores de Seguridad (NTFS / POSIX)</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Garantizar que el sistema de archivos local admita los cambios autorizados por la capa de red.
+            </p>
+<div class="mt-space-xs p-space-sm rounded-lg bg-surface-container-lowest font-code-sm text-code-sm text-on-surface flex items-center justify-between">
+<span><span class="text-secondary font-bold">Linux:</span> sudo chmod -R 770 /srv/shares/proyectos_emtp &amp;&amp; sudo chgrp -R alumnos /srv/shares/proyectos_emtp</span>
+<button class="text-secondary hover:text-on-surface text-xs font-semibold" onclick="navigator.clipboard.writeText('sudo chmod -R 770 /srv/shares/proyectos_emtp &amp;&amp; sudo chgrp -R alumnos /srv/shares/proyectos_emtp'); showToast(this);" type="button">COPIAR</button>
+</div>
+</div>
+</div>
+<!-- Paso 5 -->
+<div class="p-space-lg rounded-xl bg-surface-container flex flex-col md:flex-row gap-space-md shadow-md">
+<div class="w-12 h-12 rounded-full bg-tertiary/20 text-tertiary flex items-center justify-center font-headline-sm text-headline-sm font-bold shrink-0">
+            5
+          </div>
+<div class="flex-1 flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-tertiary uppercase">Fase 5: Mapeo y Verificación desde Cliente</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Validación de Conexión Extremo a Extremo</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Desde la estación cliente (Windows 11 o Ubuntu Workstation), validar conectividad ICMP y montar el recurso asignándole un punto de montaje o letra física.
+            </p>
+<div class="mt-space-xs p-space-sm rounded-lg bg-surface-container-lowest font-code-sm text-code-sm text-on-surface flex items-center justify-between">
+<span>net use Z: \\192.168.10.10\Proyectos /user:alumnos\estudiante1 *</span>
+<button class="text-tertiary hover:text-on-surface text-xs font-semibold" onclick="navigator.clipboard.writeText('net use Z: \\\\192.168.10.10\\Proyectos /user:alumnos\\estudiante1 *'); showToast(this);" type="button">COPIAR</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ========================================== -->
+<!-- SECCIÓN 7: LABORATORIO PRÁCTICO           -->
+<!-- ========================================== -->
+<section class="w-full px-gutter py-space-xl bg-surface-container-low" id="laboratorio">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<div>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest">Capítulo 06 // Taller Experimental</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight mt-space-xs">
+          Laboratorio Práctico: Despliegue Grupo 11
+        </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl mt-space-sm">
+          Ficha técnica del entorno de virtualización montado por el Grupo 11 y checklist interactivo para certificar cada etapa del laboratorio.
+        </p>
+</div>
+<!-- Environment Specs Card Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<div class="p-space-md rounded-xl bg-surface-container flex flex-col gap-space-xs shadow-md">
+<div class="flex items-center gap-space-xs text-primary">
+<span class="material-symbols-outlined">developer_board</span>
+<span class="font-headline-sm text-headline-sm">Hipervisor Base</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Oracle VirtualBox 7.0 / VMware Workstation Pro 17</p>
+<span class="font-code-sm text-code-sm text-primary">Modo Adaptador: Host-Only / Red Interna</span>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container flex flex-col gap-space-xs shadow-md">
+<div class="flex items-center gap-space-xs text-secondary">
+<span class="material-symbols-outlined">terminal</span>
+<span class="font-headline-sm text-headline-sm">Máquinas Virtuales</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Ubuntu Server 22.04 LTS (Samba) &amp; Windows 11 Client</p>
+<span class="font-code-sm text-code-sm text-secondary">Recursos: 2 vCPU, 4GB RAM, 40GB VDI</span>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container flex flex-col gap-space-xs shadow-md">
+<div class="flex items-center gap-space-xs text-tertiary">
+<span class="material-symbols-outlined">lan</span>
+<span class="font-headline-sm text-headline-sm">Plan de Direccionamiento</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Subred: <code class="text-tertiary">192.168.10.0/24</code> Gateway: <code class="text-tertiary">192.168.10.1</code></p>
+<span class="font-code-sm text-code-sm text-tertiary">Mascara: 255.255.255.0 • DNS: 192.168.10.10</span>
+</div>
+</div>
+<!-- Interactive Verification Checklist Simulator -->
+<div class="p-space-lg rounded-xl bg-surface-container shadow-xl flex flex-col gap-space-md">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Simulador de Checklist de Despliegue de Red</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Marca cada verificación aprobada para evaluar el porcentaje de operatividad de la infraestructura:</p>
+</div>
+<div class="text-right">
+<span class="font-headline-lg text-headline-lg font-bold text-secondary" id="progress-percent">0%</span>
+<span class="block font-code-sm text-code-sm text-on-surface-variant">Completitud Técnica</span>
+</div>
+</div>
+<!-- Dynamic Progress Bar -->
+<div class="w-full h-3 rounded-full bg-surface-container-highest overflow-hidden">
+<div class="h-full bg-secondary transition-all duration-300 w-0" id="progress-bar"></div>
+</div>
+<!-- Checklist Items -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-sm pt-space-xs">
+<label class="p-space-sm rounded-lg bg-surface-container-high hover:bg-surface-container-highest flex items-center gap-space-sm cursor-pointer transition-colors">
+<input class="lab-check w-5 h-5 rounded text-primary focus:ring-primary accent-primary" onchange="updateLabProgress()" type="checkbox"/>
+<div class="flex flex-col">
+<span class="font-body-sm text-body-sm text-on-surface font-semibold">1. Conectividad ICMP Bidireccional</span>
+<span class="font-code-sm text-code-sm text-on-surface-variant">ping 192.168.10.10 responde con 0% loss</span>
+</div>
+</label>
+<label class="p-space-sm rounded-lg bg-surface-container-high hover:bg-surface-container-highest flex items-center gap-space-sm cursor-pointer transition-colors">
+<input class="lab-check w-5 h-5 rounded text-primary focus:ring-primary accent-primary" onchange="updateLabProgress()" type="checkbox"/>
+<div class="flex flex-col">
+<span class="font-body-sm text-body-sm text-on-surface font-semibold">2. Apertura de Puerto 445 en Firewall</span>
+<span class="font-code-sm text-code-sm text-on-surface-variant">ufw allow proto tcp to any port 445</span>
+</div>
+</label>
+<label class="p-space-sm rounded-lg bg-surface-container-high hover:bg-surface-container-highest flex items-center gap-space-sm cursor-pointer transition-colors">
+<input class="lab-check w-5 h-5 rounded text-primary focus:ring-primary accent-primary" onchange="updateLabProgress()" type="checkbox"/>
+<div class="flex flex-col">
+<span class="font-body-sm text-body-sm text-on-surface font-semibold">3. Demonio smbd en ejecución activa</span>
+<span class="font-code-sm text-code-sm text-on-surface-variant">systemctl is-active smbd retorna 'active'</span>
+</div>
+</label>
+<label class="p-space-sm rounded-lg bg-surface-container-high hover:bg-surface-container-highest flex items-center gap-space-sm cursor-pointer transition-colors">
+<input class="lab-check w-5 h-5 rounded text-primary focus:ring-primary accent-primary" onchange="updateLabProgress()" type="checkbox"/>
+<div class="flex flex-col">
+<span class="font-body-sm text-body-sm text-on-surface font-semibold">4. Autenticación SMB validada</span>
+<span class="font-code-sm text-code-sm text-on-surface-variant">Credencial de usuario local o de dominio aceptada</span>
+</div>
+</label>
+<label class="p-space-sm rounded-lg bg-surface-container-high hover:bg-surface-container-highest flex items-center gap-space-sm cursor-pointer transition-colors">
+<input class="lab-check w-5 h-5 rounded text-primary focus:ring-primary accent-primary" onchange="updateLabProgress()" type="checkbox"/>
+<div class="flex flex-col">
+<span class="font-body-sm text-body-sm text-on-surface font-semibold">5. Lectura y Escritura confirmada</span>
+<span class="font-code-sm text-code-sm text-on-surface-variant">Creación de archivo prueba.txt exitosa en Z:\</span>
+</div>
+</label>
+<label class="p-space-sm rounded-lg bg-surface-container-high hover:bg-surface-container-highest flex items-center gap-space-sm cursor-pointer transition-colors">
+<input class="lab-check w-5 h-5 rounded text-primary focus:ring-primary accent-primary" onchange="updateLabProgress()" type="checkbox"/>
+<div class="flex flex-col">
+<span class="font-body-sm text-body-sm text-on-surface font-semibold">6. Comprobación de Aislamiento de Red</span>
+<span class="font-code-sm text-code-sm text-on-surface-variant">Usuarios sin permisos reciben 'Access Denied'</span>
+</div>
+</label>
+</div>
+</div>
+</div>
+</section>
+<!-- ========================================== -->
+<!-- SECCIÓN 8: EVIDENCIAS DEL GRUPO           -->
+<!-- ========================================== -->
+<section class="w-full px-gutter py-space-xl bg-surface" id="evidencias">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<div>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest">Capítulo 07 // Bitácora Visual</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight mt-space-xs">
+          Evidencias de Ejecución del Grupo 11
+        </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl mt-space-sm">
+          Galería técnica de capturas de pantalla de la puesta en marcha real de los servicios en máquinas virtuales y estaciones cliente.
+        </p>
+</div>
+<!-- 3x2 Grid de Evidencias -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-md">
+<!-- Evidencia 1 -->
+<div class="rounded-xl overflow-hidden bg-surface-container flex flex-col shadow-md">
+<div class="relative h-48 w-full bg-surface-container-highest overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Screenshot of Windows Server 2022 interface showing New Share Wizard creating an SMB network share with path and permissions in dark themed desktop style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYvtJF5vs9gFcTPAkJSNQ1kcsRPQMG4fonlT5rg2Yrr9wtrKk0DJ05VEO_gV7892ZDTMYeScbl0EzrDJDvwTsIPQ6noPqnS354PUjdM-GxIvkBqOZuKs0JZ8OHUB1xSfTbxzyJc_tPgy86xr6y53YgwXQVAX7emX7dG2uzE_DH-EcmfpCPdFE3mao3-ElpyZtuXdbBKMkj-6DlDg9dI0Zuma6x_cPs20saznegcFw"/>
+<span class="absolute top-2 right-2 px-space-xs py-space-xs rounded bg-surface-container-lowest text-primary font-code-sm text-code-sm">
+              Windows Server
+            </span>
+</div>
+<div class="p-space-md flex flex-col gap-space-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Creación de Share en Windows Server</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Asistente de nueva carpeta compartida vía Server Manager configurando permisos para el grupo Administrativos.
+            </p>
+<span class="font-code-sm text-code-sm text-primary mt-auto">Ruta: E:\Shares\Contabilidad</span>
+</div>
+</div>
+<!-- Evidencia 2 -->
+<div class="rounded-xl overflow-hidden bg-surface-container flex flex-col shadow-md">
+<div class="relative h-48 w-full bg-surface-container-highest overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Terminal shell screenshot of Ubuntu Linux showing nano editor modifying /etc/samba/smb.conf with highlighted syntax configuration blocks" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAzL-_ipsiDvfcMqdkYP4P-kIMpfHS2hcsvi50TdVFL1oLlJWiMVMlqorovmjswCEhCSIW40p9iTcO0InHsY3BhEPXXHFP3LqIx1juBCA5s4AhoQy5DnM53WnnsxaiqfXscpaIgA9jeObH5QJrxYDmOBJZj5c3ksBqdccu_4-ouzHprYHpGmOt7VWW_l8isQ2uLlvI60Pawjuo8kVtXRkS8hv38iFJ4VT_72kB-gOo"/>
+<span class="absolute top-2 right-2 px-space-xs py-space-xs rounded bg-surface-container-lowest text-secondary font-code-sm text-code-sm">
+              Ubuntu Linux
+            </span>
+</div>
+<div class="p-space-md flex flex-col gap-space-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Edición de smb.conf en Ubuntu</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Definición de directivas de seguridad, usuarios autorizados y compatibilidad con dialectos SMB3 en GNU/Linux.
+            </p>
+<span class="font-code-sm text-code-sm text-secondary mt-auto">Archivo: /etc/samba/smb.conf</span>
+</div>
+</div>
+<!-- Evidencia 3 -->
+<div class="rounded-xl overflow-hidden bg-surface-container flex flex-col shadow-md">
+<div class="relative h-48 w-full bg-surface-container-highest overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Dark command prompt window executing net share command in Windows displaying table of all shared resources, paths, and remarks" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwjwCtdTnDvZcWIw0f1C8d4jpStEL9oXb8xc_8liPqaF09fEDUayjBfRvwMStSW8xjXCRLaj2nZU3etC9vdKK-zNR7M20vw4cDxfV0RBjRNVOK7MdWESvGjrTp-63_tCsuUzrHNt73ykcuTCwdKlfc5M9ZJP3y21o8c6iOwscxukkIQli0rPYll_PDu67L_rdlUq-yuUSDymt1xOSE_Qq-ez1FFzltq4s496fu8rk"/>
+<span class="absolute top-2 right-2 px-space-xs py-space-xs rounded bg-surface-container-lowest text-primary font-code-sm text-code-sm">
+              CLI Terminal
+            </span>
+</div>
+<div class="p-space-md flex flex-col gap-space-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Verificación con 'net share'</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Salida en consola confirmando los recursos compartidos administrativos ocultos (C$, IPC$, ADMIN$) y el recurso público creado.
+            </p>
+<span class="font-code-sm text-code-sm text-primary mt-auto">Comando: cmd &gt; net share</span>
+</div>
+</div>
+<!-- Evidencia 4 -->
+<div class="rounded-xl overflow-hidden bg-surface-container flex flex-col shadow-md">
+<div class="relative h-48 w-full bg-surface-container-highest overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Windows file explorer folder properties Security tab showing advanced NTFS permissions, access control lists and inheritance settings" src="https://lh3.googleusercontent.com/aida-public/AB6AXuADw7nZmNoJawujFyDRJxy4WKMlLh6CMiQUl89mvmb-uBC2hjFvzn8lUvhmDvG0KYHyy1eALF7KE7Tev6dffUE8ZIe_SsjyB2GaJrd8C0ZLG5pvOnUM35uSAINlk_W-XRtsn6HmmBc6Qajyy-REb62sLU9jzBQI0idOovi_UGvKHsZrt6koAVKQcyokOutzP6H_bE9-RU4cG1WUwqZIldZGD8xH2ItzhlRAe3x74u4"/>
+<span class="absolute top-2 right-2 px-space-xs py-space-xs rounded bg-surface-container-lowest text-primary font-code-sm text-code-sm">
+              Windows ACL
+            </span>
+</div>
+<div class="p-space-md flex flex-col gap-space-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Permisos NTFS en Carpeta de Trabajo</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Deshabilitación de herencia y configuración explícita de grupos de usuarios con permisos de Modificar vs Solo Lectura.
+            </p>
+<span class="font-code-sm text-code-sm text-primary mt-auto">Propiedades &gt; Seguridad Avanzada</span>
+</div>
+</div>
+<!-- Evidencia 5 -->
+<div class="rounded-xl overflow-hidden bg-surface-container flex flex-col shadow-md">
+<div class="relative h-48 w-full bg-surface-container-highest overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Windows 11 File Explorer This PC view highlighting mapped network drive with letter Z connecting to server share with storage capacity bar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDY7APefSTlv13TpijAPRkuTJPGZltiFGlv9gvlPMkduSCXNHgwIvTVb1o1T_HFtd8I53ooLFVdg2QumGcXLiITIzNI4nLMH-7IgqCBy9GvMdDEOLxX_U7Jo8T7ZfItPyETLLAegKxE33huxSelrt0jCCLsFpzROnpC0QHx09vdiL4Bd8sKsuD_E437eAt_TVUoDkXzUMI_-3UMtN2-N9LNdCIoNgoanOelVihgCYw"/>
+<span class="absolute top-2 right-2 px-space-xs py-space-xs rounded bg-surface-container-lowest text-tertiary font-code-sm text-code-sm">
+              Cliente Win 11
+            </span>
+</div>
+<div class="p-space-md flex flex-col gap-space-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Mapeo de Unidad de Red Z: en Cliente</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Conexión exitosa desde el explorador de archivos con indicador de capacidad disponible y acceso a los archivos compartidos.
+            </p>
+<span class="font-code-sm text-code-sm text-tertiary mt-auto">Unidad: Z:\ (\\192.168.10.10\Publico)</span>
+</div>
+</div>
+<!-- Evidencia 6 -->
+<div class="rounded-xl overflow-hidden bg-surface-container flex flex-col shadow-md">
+<div class="relative h-48 w-full bg-surface-container-highest overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Windows Event Viewer security log showing successful audit events for network share object access and login records with event ID 5140" src="https://lh3.googleusercontent.com/aida-public/AB6AXuArg9ts_S6ryHeU77qlJ_3aP9AuK90xIDsLiFsrLAjKSnNua0fF0x2_xYvP5LvMU96zMpyGs2dZcAKzeQl__dZCbmtEquUMyKqrT-ys6FWQ5XBNcT3gKn37yUJ-EejfL9xneHRA1iGlloqB7uusLRTBGivKP2QnZlQVznJ48gS0ADs-aUpL6AJmRpfv97ppe4W8uMfm2x9x4xuADi1iMMNZhTZtF3XYlnraRg3C48o"/>
+<span class="absolute top-2 right-2 px-space-xs py-space-xs rounded bg-surface-container-lowest text-secondary font-code-sm text-code-sm">
+              Auditoría
+            </span>
+</div>
+<div class="p-space-md flex flex-col gap-space-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Registro de Auditoría en Visor de Eventos</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Trazabilidad en Security Logs (Event ID 5140) con fecha, hora, dirección IP origen y cuenta utilizada en la sesión.
+            </p>
+<span class="font-code-sm text-code-sm text-secondary mt-auto">Event ID: 5140 (Share Accessed)</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ========================================== -->
+<!-- SECCIÓN 9: DIAGNÓSTICO Y TROUBLESHOOTING  -->
+<!-- ========================================== -->
+<section class="w-full px-gutter py-space-xl bg-surface-container-low" id="diagnostico">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<div>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest">Capítulo 08 // Resolución de Incidentes</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight mt-space-xs">
+          Diagnóstico &amp; Troubleshooting
+        </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl mt-space-sm">
+          Matriz de contingencia técnica para los fallos más frecuentes experimentados en entornos de administración de recursos compartidos.
+        </p>
+</div>
+<!-- Troubleshooting Matrix -->
+<div class="overflow-x-auto rounded-xl shadow-xl bg-surface-container">
+<table class="w-full text-left font-body-sm text-body-sm text-on-surface">
+<thead class="bg-surface-container-highest text-primary font-code-sm text-code-sm uppercase tracking-wider">
+<tr>
+<th class="py-space-md px-space-md" scope="col">Error o Síntoma Frecuente</th>
+<th class="py-space-md px-space-md" scope="col">Causa Técnica Probable</th>
+<th class="py-space-md px-space-md" scope="col">Solución Recomendada Paso a Paso</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container-high">
+<tr class="hover:bg-surface-container-high transition-colors">
+<td class="py-space-md px-space-md font-bold text-error">
+                Error 0x80070035:<br/>
+<span class="font-normal font-code-sm text-code-sm text-on-surface-variant">"No se puede encontrar la ruta de red"</span>
+</td>
+<td class="py-space-md px-space-md text-on-surface-variant">
+                Fallo en resolución DNS de NetBIOS, servidor SMB apagado o bloqueo del puerto 445 en el firewall del host destino.
+              </td>
+<td class="py-space-md px-space-md font-code-sm text-code-sm text-on-surface">
+                1. Probar conectividad con IP en lugar de nombre: <code class="text-primary">\\192.168.10.10\share</code><br/>
+                2. Comprobar puerto con PowerShell: <code class="text-secondary">Test-NetConnection 192.168.10.10 -Port 445</code><br/>
+                3. Verificar habilitación del servicio "Examinador de equipos".
+              </td>
+</tr>
+<tr class="hover:bg-surface-container-high transition-colors">
+<td class="py-space-md px-space-md font-bold text-error">
+                "Acceso denegado / Permiso insuficiente"
+              </td>
+<td class="py-space-md px-space-md text-on-surface-variant">
+                Discrepancia entre Permisos de Compartir y Permisos NTFS/POSIX (la regla restrictiva deniega el permiso solicitado).
+              </td>
+<td class="py-space-md px-space-md font-code-sm text-code-sm text-on-surface">
+                1. Verificar que el usuario pertenezca al grupo con permiso de modificación.<br/>
+                2. En Linux ejecutar: <code class="text-secondary">sudo chmod 775 &lt;carpeta&gt;</code> y verificar usuario Samba en <code class="text-secondary">smbpasswd -a &lt;user&gt;</code>.
+              </td>
+</tr>
+<tr class="hover:bg-surface-container-high transition-colors">
+<td class="py-space-md px-space-md font-bold text-error">
+                "Recurso no visible en Entorno de Red"
+              </td>
+<td class="py-space-md px-space-md text-on-surface-variant">
+                Desactivación de la detección de redes en el perfil de red de Windows o servicio WS-Discovery inactivo en Linux.
+              </td>
+<td class="py-space-md px-space-md font-code-sm text-code-sm text-on-surface">
+                1. Configurar red como "Privada" en lugar de "Pública".<br/>
+                2. En el panel de control: Activar "Detección de redes y uso compartido de archivos".<br/>
+                3. Iniciar el servicio <code class="text-primary">fdm-provider</code> o instalar <code class="text-secondary">wsdd</code> en Ubuntu.
+              </td>
+</tr>
+<tr class="hover:bg-surface-container-high transition-colors">
+<td class="py-space-md px-space-md font-bold text-error">
+                Conflicto de Credenciales en Caché
+              </td>
+<td class="py-space-md px-space-md text-on-surface-variant">
+                Windows no permite que un mismo usuario se autentique contra el mismo servidor con dos conjuntos de credenciales distintos de forma simultánea.
+              </td>
+<td class="py-space-md px-space-md font-code-sm text-code-sm text-on-surface">
+                1. Limpiar sesiones SMB activas en terminal: <code class="text-primary">net use * /delete /yes</code><br/>
+                2. Purgar credenciales obsoletas en: <code class="text-primary">control keymgr.dll</code> (Administrador de Credenciales de Windows).
+              </td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+<!-- ========================================== -->
+<!-- SECCIÓN 10: EVALUACIÓN FINAL INTERACTIVA  -->
+<!-- ========================================== -->
+<section class="w-full px-gutter py-space-xl bg-surface" id="evaluacion">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<div>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest">Capítulo 09 // Validación Formativa</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight mt-space-xs">
+          Evaluación Final Interactiva (Quiz EMTP)
+        </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl mt-space-sm">
+          Ponte a prueba con este test dinámico de 5 preguntas técnicas. Recibirás corrección y feedback de forma inmediata.
+        </p>
+</div>
+<!-- Quiz Wrapper Container -->
+<div class="p-space-lg rounded-xl bg-surface-container-low shadow-xl flex flex-col gap-space-lg">
+<!-- Score Bar & Status Indicator -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm p-space-md rounded-lg bg-surface-container">
+<div>
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold">Estado de la Evaluación</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant" id="quiz-summary">Responde las 5 preguntas y presiona "Evaluar Respuestas".</p>
+</div>
+<div class="flex items-center gap-space-md">
+<div class="text-right">
+<span class="font-headline-lg text-headline-lg font-bold text-primary" id="quiz-score">0 / 5</span>
+<span class="block font-code-sm text-code-sm text-on-surface-variant">Puntaje Obtenido</span>
+</div>
+<button class="px-space-md py-space-sm rounded-lg bg-surface-container-high text-on-surface hover:bg-surface-container-highest transition-colors font-headline-sm text-headline-sm flex items-center gap-space-xs" onclick="resetQuiz()" type="button">
+<span class="material-symbols-outlined">restart_alt</span>
+              Reiniciar
+            </button>
+</div>
+</div>
+<form class="flex flex-col gap-space-md" id="quiz-form">
+<!-- Pregunta 1 -->
+<div class="p-space-md rounded-lg bg-surface-container flex flex-col gap-space-sm" data-question="1">
+<span class="font-headline-sm text-headline-sm text-primary">1. ¿Qué protocolo es el estándar de compartición de archivos en entornos Windows y Samba?</span>
+<div class="flex flex-col gap-space-xs">
+<label class="flex items-center gap-space-sm p-space-xs rounded hover:bg-surface-container-high cursor-pointer">
+<input class="accent-primary w-4 h-4" name="q1" type="radio" value="A"/>
+<span class="font-body-sm text-body-sm">A) HTTP / WebDAV</span>
+</label>
+<label class="flex items-center gap-space-sm p-space-xs rounded hover:bg-surface-container-high cursor-pointer">
+<input class="accent-primary w-4 h-4" name="q1" type="radio" value="B"/>
+<span class="font-body-sm text-body-sm">B) SMB / CIFS (Server Message Block)</span>
+</label>
+<label class="flex items-center gap-space-sm p-space-xs rounded hover:bg-surface-container-high cursor-pointer">
+<input class="accent-primary w-4 h-4" name="q1" type="radio" value="C"/>
+<span class="font-body-sm text-body-sm">C) FTP Activo</span>
+</label>
+</div>
+<div class="quiz-feedback hidden p-space-xs rounded font-code-sm text-code-sm"></div>
+</div>
+<!-- Pregunta 2 -->
+<div class="p-space-md rounded-lg bg-surface-container flex flex-col gap-space-sm" data-question="2">
+<span class="font-headline-sm text-headline-sm text-primary">2. Si un usuario tiene permiso de red "Lectura" y permiso local NTFS "Control Total", ¿cuál es el permiso efectivo?</span>
+<div class="flex flex-col gap-space-xs">
+<label class="flex items-center gap-space-sm p-space-xs rounded hover:bg-surface-container-high cursor-pointer">
+<input class="accent-primary w-4 h-4" name="q2" type="radio" value="A"/>
+<span class="font-body-sm text-body-sm">A) Control Total, porque NTFS tiene mayor jerarquía sobre el disco.</span>
+</label>
+<label class="flex items-center gap-space-sm p-space-xs rounded hover:bg-surface-container-high cursor-pointer">
+<input class="accent-primary w-4 h-4" name="q2" type="radio" value="B"/>
+<span class="font-body-sm text-body-sm">B) Lectura únicamente, porque siempre prevalece el permiso más restrictivo.</span>
+</label>
+<label class="flex items-center gap-space-sm p-space-xs rounded hover:bg-surface-container-high cursor-pointer">
+<input class="accent-primary w-4 h-4" name="q2" type="radio" value="C"/>
+<span class="font-body-sm text-body-sm">C) Modificar, como un promedio ponderado de ambos permisos.</span>
+</label>
+</div>
+<div class="quiz-feedback hidden p-space-xs rounded font-code-sm text-code-sm"></div>
+</div>
+<!-- Pregunta 3 -->
+<div class="p-space-md rounded-lg bg-surface-container flex flex-col gap-space-sm" data-question="3">
+<span class="font-headline-sm text-headline-sm text-primary">3. ¿Cuál es el comando estándar en Windows para visualizar todas las carpetas compartidas del equipo local?</span>
+<div class="flex flex-col gap-space-xs">
+<label class="flex items-center gap-space-sm p-space-xs rounded hover:bg-surface-container-high cursor-pointer">
+<input class="accent-primary w-4 h-4" name="q3" type="radio" value="A"/>
+<span class="font-body-sm text-body-sm">A) ipconfig /shares</span>
+</label>
+<label class="flex items-center gap-space-sm p-space-xs rounded hover:bg-surface-container-high cursor-pointer">
+<input class="accent-primary w-4 h-4" name="q3" type="radio" value="B"/>
+<span class="font-body-sm text-body-sm">B) showmount -e</span>
+</label>
+<label class="flex items-center gap-space-sm p-space-xs rounded hover:bg-surface-container-high cursor-pointer">
+<input class="accent-primary w-4 h-4" name="q3" type="radio" value="C"/>
+<span class="font-body-sm text-body-sm">C) net share</span>
+</label>
+</div>
+<div class="quiz-feedback hidden p-space-xs rounded font-code-sm text-code-sm"></div>
+</div>
+<!-- Pregunta 4 -->
+<div class="p-space-md rounded-lg bg-surface-container flex flex-col gap-space-sm" data-question="4">
+<span class="font-headline-sm text-headline-sm text-primary">4. En Linux, ¿qué comando se utiliza para cambiar el usuario o grupo propietario de una carpeta compartida?</span>
+<div class="flex flex-col gap-space-xs">
+<label class="flex items-center gap-space-sm p-space-xs rounded hover:bg-surface-container-high cursor-pointer">
+<input class="accent-primary w-4 h-4" name="q4" type="radio" value="A"/>
+<span class="font-body-sm text-body-sm">A) chown (Change Owner)</span>
+</label>
+<label class="flex items-center gap-space-sm p-space-xs rounded hover:bg-surface-container-high cursor-pointer">
+<input class="accent-primary w-4 h-4" name="q4" type="radio" value="B"/>
+<span class="font-body-sm text-body-sm">B) chmod</span>
+</label>
+<label class="flex items-center gap-space-sm p-space-xs rounded hover:bg-surface-container-high cursor-pointer">
+<input class="accent-primary w-4 h-4" name="q4" type="radio" value="C"/>
+<span class="font-body-sm text-body-sm">C) usermod -s</span>
+</label>
+</div>
+<div class="quiz-feedback hidden p-space-xs rounded font-code-sm text-code-sm"></div>
+</div>
+<!-- Pregunta 5 -->
+<div class="p-space-md rounded-lg bg-surface-container flex flex-col gap-space-sm" data-question="5">
+<span class="font-headline-sm text-headline-sm text-primary">5. ¿Qué puerto utiliza principalmente el protocolo SMB moderno directamente sobre TCP/IP (sin capa NetBIOS)?</span>
+<div class="flex flex-col gap-space-xs">
+<label class="flex items-center gap-space-sm p-space-xs rounded hover:bg-surface-container-high cursor-pointer">
+<input class="accent-primary w-4 h-4" name="q5" type="radio" value="A"/>
+<span class="font-body-sm text-body-sm">A) Puerto 22</span>
+</label>
+<label class="flex items-center gap-space-sm p-space-xs rounded hover:bg-surface-container-high cursor-pointer">
+<input class="accent-primary w-4 h-4" name="q5" type="radio" value="B"/>
+<span class="font-body-sm text-body-sm">B) Puerto 80</span>
+</label>
+<label class="flex items-center gap-space-sm p-space-xs rounded hover:bg-surface-container-high cursor-pointer">
+<input class="accent-primary w-4 h-4" name="q5" type="radio" value="C"/>
+<span class="font-body-sm text-body-sm">C) Puerto 445</span>
+</label>
+</div>
+<div class="quiz-feedback hidden p-space-xs rounded font-code-sm text-code-sm"></div>
+</div>
+<div class="pt-space-sm">
+<button class="px-space-xl py-space-sm rounded-lg bg-primary-container text-on-primary-container font-headline-sm text-headline-sm hover:bg-primary transition-all duration-200 shadow-md" onclick="evaluateQuiz()" type="button">
+              Validar y Calificar Evaluación
+            </button>
+</div>
+</form>
+</div>
+</div>
+</section>
+<!-- ========================================== -->
+<!-- SECCIÓN 11: BIBLIOGRAFÍA Y CRÉDITOS       -->
+<!-- ========================================== -->
+<section class="w-full px-gutter py-space-xl bg-surface-container-low" id="bibliografia">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<div>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest">Capítulo 10 // Fuentes &amp; Agradecimientos</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight mt-space-xs">
+          Bibliografía Oficial &amp; Créditos Académicos
+        </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl mt-space-sm">
+          Documentación técnica internacional y atribución del desarrollo metodológico.
+        </p>
+</div>
+<!-- Links Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<a class="p-space-lg rounded-xl bg-surface-container hover:bg-surface-container-high transition-colors flex flex-col justify-between shadow-md" href="https://learn.microsoft.com/es-es/windows-server/storage/file-server/file-server-smb-overview" rel="noopener noreferrer" target="_blank">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between text-primary">
+<span class="material-symbols-outlined text-3xl">library_books</span>
+<span class="material-symbols-outlined text-sm">open_in_new</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mt-space-xs">Microsoft Learn: Visión General de SMB</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Especificaciones de Microsoft respecto al protocolo Server Message Block y sus variantes seguras en Windows Server 2022.
+            </p>
+</div>
+<span class="font-code-sm text-code-sm text-primary mt-space-md">learn.microsoft.com</span>
+</a>
+<a class="p-space-lg rounded-xl bg-surface-container hover:bg-surface-container-high transition-colors flex flex-col justify-between shadow-md" href="https://ubuntu.com/server/docs/samba-file-server" rel="noopener noreferrer" target="_blank">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between text-secondary">
+<span class="material-symbols-outlined text-3xl">menu_book</span>
+<span class="material-symbols-outlined text-sm">open_in_new</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mt-space-xs">Ubuntu Server: Samba File Server</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Guía oficial para la instalación de daemons smbd, asignación de usuarios y configuración de repositorios compartidos en Linux.
+            </p>
+</div>
+<span class="font-code-sm text-code-sm text-secondary mt-space-md">ubuntu.com/server/docs</span>
+</a>
+<a class="p-space-lg rounded-xl bg-surface-container hover:bg-surface-container-high transition-colors flex flex-col justify-between shadow-md" href="https://www.rfc-editor.org/rfc/rfc4346" rel="noopener noreferrer" target="_blank">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between text-tertiary">
+<span class="material-symbols-outlined text-3xl">description</span>
+<span class="material-symbols-outlined text-sm">open_in_new</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mt-space-xs">IETF RFC &amp; SMB Specifications</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Estándares de Internet para el cifrado de capas de transporte, sockets de red y especificaciones de paquetes de red.
+            </p>
+</div>
+<span class="font-code-sm text-code-sm text-tertiary mt-space-md">rfc-editor.org</span>
+</a>
+</div>
+<!-- Formal Academic Credits Card -->
+<div class="p-space-lg rounded-xl bg-surface-container shadow-xl flex flex-col md:flex-row items-center gap-space-md">
+<div class="w-16 h-16 rounded-full bg-primary/20 text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-3xl">smart_toy</span>
+</div>
+<div class="flex-1">
+<span class="font-label-sm text-label-sm text-secondary uppercase font-semibold">Atribución de Innovación Pedagógica</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mt-0.5">Declaración de Uso de Herramientas de Inteligencia Artificial</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 leading-relaxed">
+            Este manual y portal didáctico interactivo fue desarrollado por el <span class="text-on-surface font-semibold">Grupo 11</span> en colaboración con modelos de Inteligencia Artificial para la estructuración de código semántico HTML5/CSS, diseño de la topología lógica vectorial y alineamiento de las preguntas del test evaluativo con las bases curriculares de la especialidad técnica.
+          </p>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- Client-side Interactive Scripts -->
+<script>
+  // Toast feedback helper for copy buttons
+  function showToast(button) {
+    const originalText = button.innerText;
+    button.innerText = '¡Copiado!';
+    button.classList.add('bg-secondary', 'text-on-secondary');
+    setTimeout(() => {
+      button.innerText = originalText;
+      button.classList.remove('bg-secondary', 'text-on-secondary');
+    }, 1500);
+  }
+
+  // Lab progress checklist calculator
+  function updateLabProgress() {
+    const checkboxes = document.querySelectorAll('.lab-check');
+    const checked = document.querySelectorAll('.lab-check:checked');
+    const percent = Math.round((checked.length / checkboxes.length) * 100);
+    
+    const bar = document.getElementById('progress-bar');
+    const label = document.getElementById('progress-percent');
+    if (bar && label) {
+      bar.style.width = percent + '%';
+      label.innerText = percent + '%';
+      if (percent === 100) {
+        label.classList.add('text-secondary');
+      }
+    }
+  }
+
+  // Interactive Quiz logic
+  const quizAnswers = {
+    q1: { correct: 'B', text: 'Correcto: SMB/CIFS es el protocolo nativo utilizado en Windows y emulado con Samba.' },
+    q2: { correct: 'B', text: 'Correcto: Siempre prevalece el permiso más restrictivo entre la capa de red y local.' },
+    q3: { correct: 'C', text: 'Correcto: "net share" lista las carpetas compartidas y sus recursos en Windows.' },
+    q4: { correct: 'A', text: 'Correcto: "chown" modifica el propietario y grupo de un directorio en POSIX.' },
+    q5: { correct: 'C', text: 'Correcto: El puerto TCP 445 transporta SMB directamente sin mediación de NetBIOS.' }
+  };
+
+  function evaluateQuiz() {
+    let score = 0;
+    const total = 5;
+
+    for (let i = 1; i <= total; i++) {
+      const qKey = 'q' + i;
+      const selected = document.querySelector('input[name="' + qKey + '"]:checked');
+      const questionCard = document.querySelector('[data-question="' + i + '"]');
+      const feedbackDiv = questionCard.querySelector('.quiz-feedback');
+
+      feedbackDiv.classList.remove('hidden', 'bg-error-container', 'text-on-error-container', 'bg-secondary/20', 'text-secondary');
+
+      if (selected && selected.value === quizAnswers[qKey].correct) {
+        score++;
+        feedbackDiv.innerText = '✓ ' + quizAnswers[qKey].text;
+        feedbackDiv.classList.add('bg-secondary/20', 'text-secondary');
+      } else {
+        feedbackDiv.innerText = '✗ Respuesta incorrecta. ' + quizAnswers[qKey].text;
+        feedbackDiv.classList.add('bg-error-container/40', 'text-error');
+      }
+    }
+
+    const scoreDisplay = document.getElementById('quiz-score');
+    const summaryDisplay = document.getElementById('quiz-summary');
+    if (scoreDisplay) scoreDisplay.innerText = score + ' / ' + total;
+    if (summaryDisplay) {
+      if (score === total) {
+        summaryDisplay.innerText = '¡Sobresaliente! Has aprobado con 100% de efectividad técnica.';
+      } else if (score >= 3) {
+        summaryDisplay.innerText = 'Buen trabajo. Has superado el umbral básico de acreditación.';
+      } else {
+        summaryDisplay.innerText = 'Revisa los fundamentos de los capítulos 3 y 4 e inténtalo nuevamente.';
+      }
+    }
+  }
+
+  function resetQuiz() {
+    document.getElementById('quiz-form').reset();
+    document.querySelectorAll('.quiz-feedback').forEach(el => {
+      el.classList.add('hidden');
+      el.innerText = '';
+    });
+    const scoreDisplay = document.getElementById('quiz-score');
+    const summaryDisplay = document.getElementById('quiz-summary');
+    if (scoreDisplay) scoreDisplay.innerText = '0 / 5';
+    if (summaryDisplay) summaryDisplay.innerText = 'Responde las 5 preguntas y presiona "Evaluar Respuestas".';
+  }
+</script></main><footer class="w-full bg-surface-container-lowest py-space-xl mt-space-xl shadow-[0_-1px_8px_rgba(0,0,0,0.3)]"><div class="max-w-7xl mx-auto px-gutter"><div class="flex flex-col md:flex-row items-center justify-between gap-space-lg mb-space-lg"><div class="flex items-center gap-space-md"><img alt="NetShare Lab Logo" class="h-7 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrDNJyfNjstKzIAoEJ2Z09HCoTpw3Q5TrfpDi5CC-2KYk9BqNBQxjLAAHuE2ysILvKTUH9vDTXk07RhvI0JSBJtJaF4zc_oxwU_Tq709cE0IWGKuB2rE9KSIChcUPAagE7Qyt3o6KlF9S6YEbb67bo6XgnW7wALSualduFtHPnNeeKBzOVYLMj2-e5TRuMGCmkACyOL3ei_Q7jgIzGhQ1PNPkGyU_vW_mXeacJU9y2MJ"/><div class="text-left"><div class="font-headline-sm text-headline-sm text-on-surface leading-tight">NetShare Lab</div><div class="font-body-sm text-body-sm text-on-surface-variant">Servicios de Red &amp; Administración de Recursos Compartidos • Bachillerato Técnico</div></div></div><div class="flex flex-wrap justify-center gap-x-space-md gap-y-space-xs font-label-sm text-label-sm text-on-surface-variant"><a class="hover:text-primary transition-colors" href="#inicio">Inicio</a><a class="hover:text-primary transition-colors" href="#fundamentos">Fundamentos</a><a class="hover:text-primary transition-colors" href="#laboratorio">Laboratorio</a><a class="hover:text-primary transition-colors" href="#diagnostico">Diagnóstico</a><a class="hover:text-primary transition-colors" href="#evaluacion">Evaluación</a><a class="hover:text-primary transition-colors" href="#bibliografia">Bibliografía</a></div></div><div class="pt-space-md flex flex-col sm:flex-row items-center justify-between gap-space-sm text-center font-code-sm text-code-sm text-on-surface-variant"><p>© 2024 NetShare Lab. Entorno Técnico Vocacional de Redes y Sistemas Operativos.</p><p class="text-secondary font-label-sm text-label-sm">Estado: Operativo 100% • Modo Sandbox Activo</p></div></div></footer></body></html>
